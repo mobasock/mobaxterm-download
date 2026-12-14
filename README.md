@@ -1,5 +1,9 @@
 # MobaXterm 26.6 Download for Windows 10/11 — Terminal with X11 and SFTP
 
+![version](https://img.shields.io/badge/version-26.6.0.5560-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-43.6_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 MobaXterm is a Windows terminal that brings the Unix toolbox along: an embedded X server, SSH and SFTP, a session manager, GNU utilities and a package repository for extra commands. Open an SSH session and an SFTP pane follows the remote directory automatically, which removes the usual scp round trip. The Home edition is a portable zip — unpack, run, and the settings stay in an .ini file next to the executable.
 
 Everything runs on top of a Cygwin-like root filesystem that MobaXterm unpacks into its own folder or into `%TEMP%` on first start. That root is why `ls`, `grep`, `awk`, `ssh` and `X11` behave as they do on a Linux box: the binaries are real ports, not cmd.exe wrappers. The X server listens on display `:0`, so an SSH session that requests X11 forwarding gets `DISPLAY` set before the shell prompt appears, and a remote GUI program draws into a normal Windows window without a separate Xming install.
@@ -17,14 +21,6 @@ Everything runs on top of a Cygwin-like root filesystem that MobaXterm unpacks i
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Free Home edition, paid Professional |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **MobaXterm 26.6.0.5560** | 43.6 MB | [Download](https://mobaxterm.mobatek.net/download-home-edition.html) |
-
-The link opens the download page, where the Home edition archive for this version sits at the top. The archive behind that link is the same one described on this page.
 
 ## Works with
 
