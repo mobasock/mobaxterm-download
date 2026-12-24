@@ -9,7 +9,7 @@ MobaXterm is a Windows terminal that brings the Unix toolbox along: an embedded 
 Everything runs on top of a Cygwin-like root filesystem that MobaXterm unpacks into its own folder or into `%TEMP%` on first start. That root is why `ls`, `grep`, `awk`, `ssh` and `X11` behave as they do on a Linux box: the binaries are real ports, not cmd.exe wrappers. The X server listens on display `:0`, so an SSH session that requests X11 forwarding gets `DISPLAY` set before the shell prompt appears, and a remote GUI program draws into a normal Windows window without a separate Xming install.
 
 <p align="center">
-  <a href="https://github.com/mobaprism/MobaXterm/releases/tag/v26.6.0.5560">
+  <a href="https://github.com/mobalora/MobaXterm/releases/tag/v26.6.0.5560">
     <img src="https://img.shields.io/badge/DOWNLOAD-MobaXterm_26.6.0.5560-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download MobaXterm">
   </a>
 </p>
